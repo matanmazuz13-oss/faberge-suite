@@ -474,3 +474,6 @@ body.cookie-open .book-float{opacity:0;pointer-events:none}
   .area-map{aspect-ratio:4/3;max-width:260px;width:100%;margin-inline:auto}
 }
 @media (max-width:600px){.area-map{aspect-ratio:4/3;max-width:230px;border-radius:12px}}
+/* a dismissed cookie notice must not keep catching taps (display:flex beats the hidden attribute) */
+.cookie[hidden]{display:none}
+.cookie:not(.in){pointer-events:none}
